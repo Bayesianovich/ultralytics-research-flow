@@ -1,0 +1,30 @@
+# Ultralytics / PyTorch Research .gitignore
+
+# System
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+.idea/
+.vscode/
+
+# Environment
+.env
+venv/
+env/
+
+# Ultralytics & Data (IMPORTANT)
+runs/
+datasets/
+*.pt
+*.onnx
+*.engine
+yolov8*.pt
+yolo*.pt
+
+# Experiment logs (if you have custom ones outside runs/)
+logs/
+wandb/
+
+# Local configuration overrides
+config_local.yaml
